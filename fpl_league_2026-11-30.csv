@@ -1,0 +1,181 @@
+rank,manager,team_name,total,gw_pts,chips_used,bank,squad_value,gw_transfers,gw_hit_cost,active_chip,player,pl_team,pos,role,benched,mult
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Suzuki,AVL,GKP,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Colwill,CHE,DEF,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Gabriel,ARS,DEF,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Van Hecke,TOT,DEF,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Rogers,CHE,MID,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Manzambi,AVL,MID,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Wirtz,LIV,MID,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Rayan,BOU,MID,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Haaland,MCI,FWD,,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,N.Jackson,AVL,FWD,C,,2
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Evanilson,BOU,FWD,V,,1
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Rushworth,COV,GKP,,BENCH,0
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Kudus,TOT,MID,,BENCH,0
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Calafiori,ARS,DEF,,BENCH,0
+1,Charles Bellm,Wildmoor Gardeners,742,51,"3xc@GW3, wildcard@GW9, bboost@GW10",0.9,102.9,1,0,,Diop,IPS,DEF,,BENCH,0
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Verbruggen,BHA,GKP,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,De Cuyper,BHA,DEF,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Bogle,LEE,DEF,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Van Hecke,TOT,DEF,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Konsa,ARS,DEF,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Wirtz,LIV,MID,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Groß,BHA,MID,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Tavernier,BOU,MID,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Haaland,MCI,FWD,V,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,N.Jackson,AVL,FWD,C,,2
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Evanilson,BOU,FWD,,,1
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Kinsky,TOT,GKP,,BENCH,0
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Rogers,CHE,MID,,BENCH,0
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Calafiori,ARS,DEF,,BENCH,0
+2,Thomas MacDermot,Tottenham For Life,739,56,"wildcard@GW3, 3xc@GW5, bboost@GW10",1.0,102.9,2,4,,Mbeumo,MUN,MID,,BENCH,0
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Kinsky,TOT,GKP,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Konsa,ARS,DEF,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Calafiori,ARS,DEF,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Muharemović,LEE,DEF,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,De Cuyper,BHA,DEF,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Groß,BHA,MID,V,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Rogers,CHE,MID,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Palmer,CHE,MID,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,N.Jackson,AVL,FWD,C,,2
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Haaland,MCI,FWD,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Evanilson,BOU,FWD,,,1
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Raya,ARS,GKP,,BENCH,0
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Schade,BRE,MID,,BENCH,0
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,King,FUL,MID,,BENCH,0
+3,George Williams,Neves Gonna Win,726,43,"3xc@GW3, wildcard@GW6",1.1,102.9,1,0,,Giles,HUL,DEF,,BENCH,0
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Verbruggen,BHA,GKP,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Araujo,LIV,DEF,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,De Cuyper,BHA,DEF,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Konsa,ARS,DEF,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Rogers,CHE,MID,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Tavernier,BOU,MID,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Groß,BHA,MID,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,McGinn,AVL,MID,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Evanilson,BOU,FWD,,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Haaland,MCI,FWD,V,,1
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,N.Jackson,AVL,FWD,C,,2
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Raya,ARS,GKP,,BENCH,0
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Neto,CHE,MID,,BENCH,0
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Calafiori,ARS,DEF,,BENCH,0
+4,Gareth Bladen,Trippier Up,694,41,"wildcard@GW9, bboost@GW11",1.6,103.7,0,0,,Tarkowski,EVE,DEF,,BENCH,0
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Verbruggen,BHA,GKP,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Konsa,ARS,DEF,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Araujo,LIV,DEF,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Van Hecke,TOT,DEF,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,De Cuyper,BHA,DEF,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Tavernier,BOU,MID,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Groß,BHA,MID,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Rogers,CHE,MID,V,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Wirtz,LIV,MID,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,N.Jackson,AVL,FWD,C,,2
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Evanilson,BOU,FWD,,,1
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Kinsky,TOT,GKP,,BENCH,0
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Haaland,MCI,FWD,,BENCH,0
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Cherki,MCI,MID,,BENCH,0
+5,Tom Ainscough,Ginger Mourinho's XI,694,45,bboost@GW7,1.1,103.7,3,4,,Calafiori,ARS,DEF,,BENCH,0
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Donnarumma,MCI,GKP,V,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Guéhi,MCI,DEF,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Calafiori,ARS,DEF,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Konsa,ARS,DEF,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,De Cuyper,BHA,DEF,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,van Ewijk,COV,DEF,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Rogers,CHE,MID,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,McGinn,AVL,MID,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Groß,BHA,MID,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Haaland,MCI,FWD,C,,2
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Isak,LIV,FWD,,,1
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Kinsky,TOT,GKP,,BENCH,0
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Rice,ARS,MID,,BENCH,0
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Gomez,BHA,MID,,BENCH,0
+6,Thomas Cottrell,Tomahawk FC,679,32,,3.2,101.5,0,0,,Walle Egeli,IPS,FWD,,BENCH,0
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Raya,ARS,GKP,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Calafiori,ARS,DEF,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Araujo,LIV,DEF,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,De Cuyper,BHA,DEF,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Rogers,CHE,MID,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Groß,BHA,MID,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Gomez,BHA,MID,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Tavernier,BOU,MID,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Calvert-Lewin,LEE,FWD,,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Haaland,MCI,FWD,V,,1
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Isak,LIV,FWD,C,,2
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Palmer,IPS,GKP,,BENCH,0
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Guéhi,MCI,DEF,,BENCH,0
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Schade,BRE,MID,,BENCH,0
+7,Piers Manktelow,Clyne of Duty,666,41,"wildcard@GW8, 3xc@GW10",0.7,101.4,1,0,,Thomas,COV,DEF,,BENCH,0
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Kelleher,BRE,GKP,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Guéhi,MCI,DEF,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,De Cuyper,BHA,DEF,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Bogle,LEE,DEF,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Calafiori,ARS,DEF,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Wirtz,LIV,MID,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Tavernier,BOU,MID,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Palmer,CHE,MID,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Groß,BHA,MID,,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Isak,LIV,FWD,V,,1
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Haaland,MCI,FWD,C,,2
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Palmer,IPS,GKP,,BENCH,0
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Kusi-Asare,FUL,FWD,,BENCH,0
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Hughes,CRY,MID,,BENCH,0
+8,Peter Morgan,Liverrule,666,57,,1.6,100.7,1,0,,Diop,IPS,DEF,,BENCH,0
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Verbruggen,BHA,GKP,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Calafiori,ARS,DEF,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Justin,LEE,DEF,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,De Cuyper,BHA,DEF,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Groß,BHA,MID,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Rogers,CHE,MID,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Tavernier,BOU,MID,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Wirtz,LIV,MID,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Isak,LIV,FWD,C,,2
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Haaland,MCI,FWD,V,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Evanilson,BOU,FWD,,,1
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Trafford,LEE,GKP,,BENCH,0
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Shaw,MUN,DEF,,BENCH,0
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Tzolis,ARS,MID,,BENCH,0
+9,Will Carrick,Will's FPL Team,665,51,,0.4,101.0,4,0,,Diop,IPS,DEF,,BENCH,0
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Raya,ARS,GKP,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,De Cuyper,BHA,DEF,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Calafiori,ARS,DEF,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,J.Timber,ARS,DEF,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Jacquet,LIV,DEF,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Diop,IPS,DEF,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Rogers,CHE,MID,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Mbeumo,MUN,MID,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Groß,BHA,MID,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Henderson,CHE,MID,,,1
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Haaland,MCI,FWD,C,,2
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Verbruggen,BHA,GKP,,BENCH,0
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Cherki,MCI,MID,V,BENCH,0
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,João Pedro,CHE,FWD,,BENCH,0
+10,Guy Bartleet,The Untouchables,656,39,"bboost@GW1, 3xc@GW5, wildcard@GW8",0.0,100.7,0,0,,Furo,BRE,FWD,,BENCH,0
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Verbruggen,BHA,GKP,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Konsa,ARS,DEF,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Calafiori,ARS,DEF,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Gabriel,ARS,DEF,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Palmer,CHE,MID,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Rogers,CHE,MID,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Groß,BHA,MID,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Tavernier,BOU,MID,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Isak,LIV,FWD,C,,2
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Kostoulas,BHA,FWD,,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,N.Jackson,AVL,FWD,V,,1
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Dubravka,TOT,GKP,,BENCH,0
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Hughes,CRY,MID,,BENCH,0
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Thomas,COV,DEF,,BENCH,0
+11,Michael Barnard,Carricks Apprentice,641,26,,7.8,101.4,3,4,,Shaw,MUN,DEF,,BENCH,0
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Verbruggen,BHA,GKP,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Konsa,ARS,DEF,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Vuskovic,BHA,DEF,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Van Hecke,TOT,DEF,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,De Cuyper,BHA,DEF,V,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,B.Fernandes,MUN,MID,C,,2
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Palmer,CHE,MID,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Ødegaard,ARS,MID,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Rogers,CHE,MID,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Evanilson,BOU,FWD,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Isak,LIV,FWD,,,1
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Palmer,IPS,GKP,,BENCH,0
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,King,FUL,MID,,BENCH,0
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Diop,IPS,DEF,,BENCH,0
+12,Alex Pollen,Wizard HQ,617,35,wildcard@GW4,1.2,100.2,2,4,,Thiago,BRE,FWD,,BENCH,0

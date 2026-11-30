@@ -3,7 +3,7 @@ name: FPL Weekly Pull
 on:
   schedule:
     # Every Friday 06:45 UTC (06:45 UK winter / 07:45 summer)
-    - cron: "45 6 * * FRI"
+        - cron: "45 6 * * *"
   workflow_dispatch: {}   # lets you trigger a run manually any day
 
 permissions:

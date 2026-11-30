@@ -1,0 +1,36 @@
+name: FPL Weekly Pull
+
+on:
+  schedule:
+    # Every Friday 06:45 UTC (06:45 UK winter / 07:45 summer)
+    - cron: "45 6 * * FRI"
+  workflow_dispatch: {}   # lets you trigger a run manually any day
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run FPL pull
+        run: python fpl_weekly_brief_v4.py
+
+      - name: Commit CSVs
+        run: |
+          git config user.name "fpl-bot"
+          git config user.email "fpl-bot@users.noreply.github.com"
+          cp fpl_brief_*.csv latest_brief.csv
+          cp fpl_league_*.csv latest_league.csv
+          git add -A
+          git commit -m "FPL data $(date -u +%F)" || echo "nothing to commit"
+          git push
